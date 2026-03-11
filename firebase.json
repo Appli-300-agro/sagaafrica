@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "sagaafrica",
+    "site": "sagaafrica-2fgwb",
     "public": "dist",
     "ignore": [
       "firebase.json",
